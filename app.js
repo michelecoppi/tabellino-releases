@@ -36,7 +36,8 @@
   function fallback(message) {
     btn.href = FALLBACK;
     label.textContent = 'Scarica per Windows';
-    setMeta([{ text: 'Windows 10 o 11, 64 bit' }, { text: 'circa 5 MB' }]);
+    // Niente dimensione stimata: l'unico numero mostrato è quello vero dell'installer, letto da GitHub.
+    setMeta([{ text: 'Windows 10 o 11, 64 bit' }]);
     status.textContent = message;
     status.dataset.kind = 'warn';
     status.hidden = false;

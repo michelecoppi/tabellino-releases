@@ -67,6 +67,8 @@ img { max-width: 100%; display: block; }
 .nav a.nav__cta { background: var(--red); color: #fff; padding: 7px 16px; border-radius: 8px; font-family: var(--font-display); font-weight: 800; font-size: 17px; letter-spacing: 0.06em; text-transform: uppercase; }
 .nav a.nav__cta:hover { background: var(--red-hover); }
 @media (max-width: 520px) { .nav { gap: 14px; font-size: 14px; } .nav a.nav__cta { padding: 6px 12px; font-size: 15px; } .brand { font-size: 20px; } .brand img { width: 26px; height: 26px; } }
+/* Sugli schermi stretti restano solo le voci che stanno in una riga: prima esce «Schermate», poi «Il gioco». */
+@media (max-width: 520px) { .nav a:nth-child(2) { display: none; } }
 @media (max-width: 400px) { .nav a:first-child { display: none; } }
 
 /* Hero */
@@ -98,11 +100,15 @@ img { max-width: 100%; display: block; }
 .hero__shot figure.is-empty { aspect-ratio: 16 / 10; display: grid; place-items: center; }
 .hero__shot figure.is-empty img { width: 40%; aspect-ratio: 1; border-radius: 22%; }
 @keyframes float { 0%, 100% { transform: perspective(1400px) rotateY(-6deg) rotateX(2deg) translateY(0); } 50% { transform: perspective(1400px) rotateY(-6deg) rotateX(2deg) translateY(-8px); } }
-.rise { animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
-.rise:nth-child(2) { animation-delay: 0.08s; }
-.rise:nth-child(3) { animation-delay: 0.16s; }
-.rise:nth-child(4) { animation-delay: 0.24s; }
-@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+/* Titolo e bottone sono visibili dal primo fotogramma (solo un piccolo scivolamento):
+   su un telefono lento la pagina non deve partire vuota. Solo la schermata entra in dissolvenza. */
+.rise { animation: rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.rise:nth-child(2) { animation-delay: 0.05s; }
+.rise:nth-child(3) { animation-delay: 0.1s; }
+.rise:nth-child(4) { animation-delay: 0.15s; }
+.hero__shot.rise { animation-name: rise-fade; animation-delay: 0.15s; }
+@keyframes rise { from { transform: translateY(10px); } to { transform: none; } }
+@keyframes rise-fade { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 
 @media (max-width: 880px) {
   .hero { padding: 44px 0 56px; }
@@ -131,6 +137,16 @@ section[id], details[id] { scroll-margin-top: 72px; }
 .card p { color: var(--ink-2); font-size: 16.5px; }
 .card code, .sub code, li code { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: 0.9em; background: var(--inset); border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; color: var(--ink); }
 @media (max-width: 880px) { .cards { grid-template-columns: 1fr; } section.block { padding: 52px 0; } }
+
+/* Il gioco: sei riquadri */
+.feats { margin: 34px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.feat { background: var(--raised); border: 1px solid var(--line); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.feat svg { width: 40px; height: 40px; padding: 8px; border-radius: 10px; background: var(--blue); color: #fff; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; margin-bottom: 4px; }
+.feat:first-child svg { background: var(--red); }
+.feat h3 { font-size: 25px; }
+.feat p { color: var(--ink-2); font-size: 16.5px; }
+@media (max-width: 960px) { .feats { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .feats { grid-template-columns: 1fr; } .feat { padding: 20px; } }
 
 .reqs { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
 .reqs li { background: rgba(18, 33, 74, 0.7); border: 1px solid var(--line); border-radius: 999px; padding: 5px 13px; font-weight: 500; font-size: 14.5px; color: var(--ink-2); }
