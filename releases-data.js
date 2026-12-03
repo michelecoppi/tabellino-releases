@@ -1,0 +1,615 @@
+window.tabellinoReleases = [
+  {
+    "version": "0.6.1",
+    "tag": "v0.6.1",
+    "date": "3 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.6.1",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.6.1/Tabellino_0.6.1_x64-setup.exe",
+      "size": "6,0 MB",
+      "checksum": "0b66b12ccc5942391a013c663fdb90fd10dacbcfc6ffebc1f8163192ede77b72"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Minuti e rendimento in campo contano nella crescita dei giocatori. Puoi scegliere una macroarea per tutta la rosa."
+        ]
+      },
+      {
+        "title": "Crescita",
+        "lines": [
+          "In estate, giocare con continuità e rendere sopra le attese aiuta a crescere. Pochi minuti e un rendimento sotto le attese possono rallentare lo sviluppo.",
+          "Per ogni giocatore puoi scegliere una macroarea, impostare un lavoro bilanciato o lasciare la scelta all’allenatore. Fino a tre giocatori possono avere un piano dedicato."
+        ]
+      },
+      {
+        "title": "Valutazioni e scouting",
+        "lines": [
+          "Overall e potenziale hanno una nuova scala. Lo stesso giocatore ha la stessa valutazione sulla scheda e nello scouting prepartita.",
+          "Nelle classifiche di merito si usano le valutazioni interne per distinguere giocatori con lo stesso overall visibile."
+        ]
+      },
+      {
+        "title": "Premi e mercato",
+        "lines": [
+          "La pagina Premi mette in evidenza il campione e l’MVP e distingue i leader provvisori dai vincitori.",
+          "Dal Mercato puoi raggiungere la lista dei giocatori in vendita, cercare nella rosa per nome o ruolo e mettere un giocatore sul mercato dalla sua riga."
+        ]
+      },
+      {
+        "title": "Online",
+        "lines": [
+          "Per entrare nella stessa stanza, host e ospiti devono aggiornare alla 0.6.1."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.6.0",
+    "tag": "v0.6.0",
+    "date": "3 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.6.0",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.6.0/Tabellino_0.6.0_x64-setup.exe",
+      "size": "6,0 MB",
+      "checksum": "5da58e3fad6eda851319a39f2419353dee5e5305bfbb1dac0c9a6bf57fb9393b"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "La città e il palazzetto prendono vita, i giocatori in 3D sembrano atleti veri e la panchina in diretta è tutta nuova."
+        ]
+      },
+      {
+        "title": "Diretta",
+        "lines": [
+          "Il pannello della partita ha cinque schede accanto al campo: Cambi, Tattiche, Statistiche, Avversario e Regole. Su computer le chiamate rapide restano sempre in vista.",
+          "Per un cambio tocca chi esce e poi chi entra, o trascina le carte. Su ogni carta c’è l’overall.",
+          "«Falli e rendimento» mostra i numeri di ogni giocatore. In «Statistiche» trovi confronto tra le squadre, tabellini, cronaca e mappa dei tiri.",
+          "Sul telefono il pannello si apre dal basso, con il punteggio sempre visibile."
+        ]
+      },
+      {
+        "title": "Partita in 3D",
+        "lines": [
+          "Giocatori nuovi: corpi, teste, mani e scarpe modellati, divise più curate, differenze visibili di altezza, peso e braccia.",
+          "La corsa è più naturale e i piedi stanno a terra. Dopo un canestro la palla rimbalza sul parquet.",
+          "Parquet, palla, maglie e panchine hanno superfici più realistiche."
+        ]
+      },
+      {
+        "title": "Suoni",
+        "lines": [
+          "Pubblico, retina, palleggi e scarpe hanno suoni registrati dal vero."
+        ]
+      },
+      {
+        "title": "Città",
+        "lines": [
+          "Ogni città nasce dal suo territorio: porto sul mare, ponti sul fiume, rocca in alto, quartieri, viali e campagna.",
+          "Si vede in 2D o nel plastico 3D che puoi girare. Tocca un luogo per leggerne la storia.",
+          "«Memoria della città» raccoglie titoli, finali, gemellaggi, inaugurazioni e decisioni."
+        ]
+      },
+      {
+        "title": "Palazzetto",
+        "lines": [
+          "Ogni club ha il suo palazzetto, con pianta, stile e tetto diversi. Lo vedi in 2D o nello spaccato 3D.",
+          "Con «Anteprima» guardi i lavori prima di ordinarli: oggi, in cantiere e a lavori finiti.",
+          "«Visita da tifoso» ti porta nel tuo palazzetto o in quello di un’altra squadra.",
+          "Nel giorno di partita trovi avversaria, data e pubblico previsto."
+        ]
+      },
+      {
+        "title": "Correzioni",
+        "lines": [
+          "Nel calendario i numeri delle partite sono più grandi.",
+          "Nello scouting l’incertezza dei giocatori più forti era mostrata troppo piccola: ora è quella giusta.",
+          "La Guida descrive il nuovo pannello della diretta."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.5.3",
+    "tag": "v0.5.3",
+    "date": "1 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.5.3",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.5.3/Tabellino_0.5.3_x64-setup.exe",
+      "size": "4,5 MB",
+      "checksum": "6824cc855cb2da2dbf6685d74a78fea9290bddd261ea8b3c478a94b057cd4497"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Le schermate che erano solo testo e numeri diventano visive: presentazione della partita, mappa della città, pianta del palazzetto, tabellone dei playoff completo e le facce dei giocatori. E sul telefono si gioca più comodi."
+        ]
+      },
+      {
+        "title": "Partite",
+        "lines": [
+          "Aprendo una partita non ancora giocata trovi la presentazione: probabilità di vittoria, forma delle ultime 5, i due uomini chiave con le medie, il confronto in stagione con il piazzamento in lega, gli assenti e gli scontri diretti.",
+          "Nel box score, «Migliori in campo» mostra la faccia dei giocatori."
+        ]
+      },
+      {
+        "title": "Città e palazzetto",
+        "lines": [
+          "In «La nostra città» c’è la mappa disegnata: mare, fiume, colline o montagne secondo il territorio, i quartieri e i luoghi simbolo numerati. Tocca un numero per leggerne la storia.",
+          "In cima al Palazzetto c’è la pianta vista dall’alto: i settori si riempiono secondo l’affluenza con il prezzo dei biglietti scelto, e i lavori su capienza, comfort e immagine si vedono."
+        ]
+      },
+      {
+        "title": "Playoff e giocatori",
+        "lines": [
+          "Durante la regular season la pagina Playoff mostra il tabellone «se finisse oggi» fino alla finale, e una riga ti dice dove sarebbe la tua squadra.",
+          "Faccine accanto ai nomi nei leader di Giocatori, Statistiche e Plancia e nei leader della squadra.",
+          "La scheda del giocatore ha una testata più compatta: carta, dati e overall in fila."
+        ]
+      },
+      {
+        "title": "Telefono",
+        "lines": [
+          "Scorrendo verso il basso la testata rientra e resta solo il menu; risalendo torna intera.",
+          "Il menu sfuma dove ci sono altre voci, e il menu «Lega» sta tutto nello schermo.",
+          "La Classifica entra nello schermo con le colonne principali; «Tutte le colonne» mostra le altre.",
+          "In diretta, sui telefoni bassi il campo non esce più dallo schermo. Sui telefoni stretti il tema si cambia da Impostazioni."
+        ]
+      },
+      {
+        "title": "Menu e avvisi",
+        "lines": [
+          "Mercato e Bilanci, finché sono vuoti, dicono quanto manca alla fine della stagione, fino a quale giornata si possono fare scambi e cosa puoi fare intanto.",
+          "Nel menu della simulazione la descrizione sta sotto ogni voce.",
+          "Gli avvisi a comparsa non coprono più il fondo della pagina."
+        ]
+      },
+      {
+        "title": "Correzioni",
+        "lines": [
+          "Testi più leggibili nel tabellone dei playoff (vittorie e sigla della tua squadra) e nella scheda del giocatore (numero di maglia e soprannome)."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.5.2",
+    "tag": "v0.5.2",
+    "date": "1 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.5.2",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.5.2/Tabellino_0.5.2_x64-setup.exe",
+      "size": "4,4 MB",
+      "checksum": "00398463dd7528233781a29aaf00625feb53dce6b2b2f2392c2806cfd051ee37"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Valutazioni dei giocatori più oneste: 99 ora vuol dire davvero «al massimo»."
+        ]
+      },
+      {
+        "title": "Valutazioni",
+        "lines": [
+          "Prima molte abilità forti si fermavano a 99 anche se il giocatore continuava a migliorare. Ora sopra 88 i valori salgono più lentamente e 99 arriva solo quando un’abilità non può più crescere.",
+          "I giocatori più forti possono quindi vedere qualche punto in meno nella scheda e nell’overall. In partita non cambia nulla: rendono esattamente come prima.",
+          "In «Crescita giocatori» le schede delle macroaree mostrano gli stessi valori della scheda giocatore. Se un’abilità è già a 99 te lo dicono: allenarla non la fa più salire."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.5.1",
+    "tag": "v0.5.1",
+    "date": "1 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.5.1",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.5.1/Tabellino_0.5.1_x64-setup.exe",
+      "size": "4,4 MB",
+      "checksum": "0ecc6fab47e194d2f3c323cde83b8f97c5fbe16137696e22b3ef6d5138e3f3d7"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Una Guida tutta nuova, la crescita dei giocatori più chiara e un calendario ridisegnato."
+        ]
+      },
+      {
+        "title": "Guida",
+        "lines": [
+          "La Guida è ora un manuale illustrato in 13 capitoli: primo giorno, plancia e «Da fare», rosa, tattica e panchina, diretta 2D e 3D, mercato, stagione e playoff, eventi speciali, club, online, salvataggi e app desktop, impostazioni, regolamento.",
+          "Si cerca per parola, ha un percorso per chi inizia e disegni che mostrano dove trovare le cose. Su telefono scegli capitolo e sezione dall’alto."
+        ]
+      },
+      {
+        "title": "Calendario",
+        "lines": [
+          "I giorni si scelgono dalla striscia delle date, divisa per mese; un trattino rosso segna quelli in cui gioca la tua squadra.",
+          "Le schede delle partite sono tutte allineate: derby e rivincite hanno un’etichetta dentro la scheda, la freccia indica chi ha vinto e prima della gara vedi il bilancio delle due squadre. La tua partita apre sempre il tabellone.",
+          "«La stagione di…» mostra per ogni gara l’avversario, «@» per le trasferte, il risultato o la data, e la prossima partita in evidenza."
+        ]
+      },
+      {
+        "title": "Crescita e carriera",
+        "lines": [
+          "In «Crescita giocatori» ogni macroarea è una scheda che mostra le due abilità che allena e i valori attuali del giocatore. Un tocco assegna o toglie il piano.",
+          "I tre piani di crescita mostrano quanto manca al pieno effetto; la rosa è una griglia cliccabile con l’area di ciascuno.",
+          "La pagina Carriera ha un riepilogo in alto, obiettivi con l’avanzamento in tempo reale e pannelli richiudibili. Regole e sfida si leggono ma non si cambiano più a carriera avviata."
+        ]
+      },
+      {
+        "title": "Plancia e proposte",
+        "lines": [
+          "«Da fare» ti ricorda il piano partita per la prossima gara e, nelle prime due settimane, i piani di crescita liberi. Puoi ridurlo con «Riduci».",
+          "Le proposte sono più leggibili: icona e colore per tipo, scadenza in evidenza, negli scambi «Arriva / Parte» affiancati con il valore dei giocatori."
+        ]
+      },
+      {
+        "title": "Correzioni",
+        "lines": [
+          "Nell’app desktop, dopo aver ridimensionato la finestra o con F11, l’arena 3D non si allarga più all’infinito restando nera."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.5.0",
+    "tag": "v0.5.0",
+    "date": "1 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.5.0",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.5.0/Tabellino_0.5.0_x64-setup.exe",
+      "size": "4,4 MB",
+      "checksum": "d7df7df15dd11293c91e72757ee225fbbbec4cba2820e7901ae1b121dfed7f68"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "I giocatori crescono in modo più leggibile, il fine stagione procede una tappa alla volta anche online e le carriere lunghe restano leggere e veloci."
+        ]
+      },
+      {
+        "title": "Salvataggi e velocità",
+        "lines": [
+          "Le carriere lunghe pesano circa la metà: dopo 25 stagioni il salvataggio passa da 84 a 48 MB. I salvataggi delle versioni precedenti si alleggeriscono da soli alla prima apertura.",
+          "I punti di ripristino occupano circa un decimo dello spazio di prima.",
+          "Il gioco si apre più in fretta: per arrivare al menu scarica circa un terzo del codice di prima.",
+          "Nelle carriere lunghe ogni comando risponde molto più in fretta: dopo 25 stagioni circa un quarto di secondo invece di quasi un secondo.",
+          "Le partite della CPU in regular season più vecchie di due stagioni diventano d’archivio: non si possono più rivedere azione per azione. Risultati, statistiche, premi e albo d’oro restano tutti. Le tue partite e quelle di playoff si rivedono sempre."
+        ]
+      },
+      {
+        "title": "Primi passi",
+        "lines": [
+          "Una nuova carriera parte da «Il tuo mondo»: mondo casuale e regole consigliate già pronti, il seed tra le opzioni avanzate. I passi sono sei.",
+          "Dopo la Genesi l’introduzione mostra solo la tua nazione e la tua città.",
+          "Se scegli il general manager il gioco ti dice chiaramente che la panchina la guida l’allenatore, e con un tocco puoi guidarla tu.",
+          "Nuova scena «Il primo giorno»: il presidente ti dà gli obiettivi, il capitano si presenta, lo staff propone lo stile di gioco adatto alla rosa e il direttore commerciale ti chiede il prezzo degli abbonamenti. Ogni scelta si può rimandare."
+        ]
+      },
+      {
+        "title": "In partita",
+        "lines": [
+          "Il pannello della panchina è nuovo e non ripete il tabellone: in cima solo gli avvisi che servono (chi è stanco, chi rischia l’espulsione, il bonus), poi quattro schede (Tattica, Avversario, Box, Regole), fallo intenzionale, piano per il finale e rotazione. Timeout e raddoppio restano nella barra sotto il campo.",
+          "Il consiglio del vice si applica con un tocco, e si vede un consiglio alla volta: durante la chiamata del coach parla solo lei.",
+          "La chiamata del coach è più compatta, con le risposte come pulsanti. Su telefono sale dal basso sopra il campo.",
+          "Su telefono velocità, pulsanti per avanzare e schemi di attacco e difesa sono allineati; gli schemi scorrono di lato su una riga.",
+          "Nella prima partita in diretta quattro fumetti spiegano dove si cambia l’assetto, timeout e chiamate, la chiamata del coach e gli avvisi."
+        ]
+      },
+      {
+        "title": "La mia squadra",
+        "lines": [
+          "Lo spogliatoio è ridisegnato: grafico dei legami centrato, coppie, tensioni e famiglie accanto, allenatore, chimica e intesa più leggibili.",
+          "Grafico ed elenchi ora mostrano gli stessi legami, segnati come forti o leggeri."
+        ]
+      },
+      {
+        "title": "Crescita",
+        "lines": [
+          "Nel menu del club trovi Crescita giocatori: scegli la macroarea su cui lavorare, avvia una riqualificazione di ruolo e rileggi i resoconti di ogni stagione. Con la carriera da GM decide l’allenatore.",
+          "Il potenziale dei giovani si rivede in base al rendimento: chi supera le attese può salire, chi gioca poco o va sotto le attese per due stagioni può scendere. La scheda giocatore spiega perché.",
+          "Per i veterani l’allenamento mirato rallenta il declino.",
+          "L’allenamento mirato ora si vede: le abilità della macroarea scelta crescono ogni anno fino ai 30 anni, a spese delle altre. Il valore complessivo atteso non cambia.",
+          "Il potenziale mostrato non è mai più basso del valore attuale del giocatore."
+        ]
+      },
+      {
+        "title": "Fine stagione",
+        "lines": [
+          "Premi, draft, resoconto della crescita, diritti, free agency e camp si confermano una tappa alla volta. Non c’è più il pulsante che salta tutto.",
+          "Online l’host prosegue quando tutti i partecipanti hanno confermato la tappa. Ogni giornata di mercato richiede la sua conferma. Serve la stessa versione del gioco per tutti: aggiorna prima di entrare in una stanza.",
+          "Nel camp la rosa mostra i giocatori davvero in squadra e il taglio funziona sempre."
+        ]
+      },
+      {
+        "title": "Correzioni",
+        "lines": [
+          "La cronaca non duplica più le righe quando un fallo porta all’espulsione.",
+          "Chiudendo la Sala TV la replica resta chiusa.",
+          "L’MVP delle Finali si calcola sulle partite davvero giocate.",
+          "Le squadre della CPU non firmano e lasciano scadere di continuo contratti da 10 giorni: ora sono una cinquantina a stagione, come nella realtà.",
+          "In una lega appena creata il backup dello slot si salva subito.",
+          "Online, nelle carriere lunghe o con una rete lenta gli ospiti non cadono più quando l’host simula molte giornate di fila: lo stato della lega parte quando la rete è pronta a riceverlo.",
+          "Online, un inciampo della rete mentre l’host aspetta un amico non fa più scadere l’invito.",
+          "Online, «Annulla» mentre aspetti l’host ferma davvero l’ingresso: non entri più nella stanza se l’host ti collega dopo. Se l’host non ti collega entro dieci minuti, il gioco te lo dice."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.4.1",
+    "tag": "v0.4.1",
+    "date": "28 novembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.4.1",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.4.1/Tabellino_0.4.1_x64-setup.exe",
+      "size": "4,4 MB",
+      "checksum": "ef5d822f5fb9a830fd9937abddd1e365b790672b9180c7ba0bf7480538e51b74"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Le soste in diretta spiegano cosa sta succedendo, il referto rimanda alle azioni chiave e il confronto giocatori mostra come cambierebbe la tua rosa."
+        ]
+      },
+      {
+        "title": "In diretta",
+        "lines": [
+          "Le chiamate del coach spiegano il parziale subito, il rischio di espulsione per falli o il cambio di tattica dell’avversario. Puoi aprire subito tattiche o rotazioni, scegliere una risposta suggerita quando disponibile oppure riprendere la partita."
+        ]
+      },
+      {
+        "title": "Dopo la partita",
+        "lines": [
+          "Nel referto, «Come si è decisa» mette in evidenza un parziale e il quintetto più efficace della squadra vincente. Puoi rivedere entrambi dal punto giusto della replica.",
+          "La stessa sezione confronta i punti segnati dal campo con quelli attesi dalle due squadre e apre la mappa dei tiri."
+        ]
+      },
+      {
+        "title": "Rosa e mercato",
+        "lines": [
+          "Nel confronto giocatori vedi chi si contende i minuti con ogni candidato, quali ruoli servono alla tua rotazione e quanto margine salariale resterebbe la prossima stagione. La stima usa gli stipendi già fissati."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.4.0",
+    "tag": "v0.4.0",
+    "date": "27 novembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.4.0",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.4.0/Tabellino_0.4.0_x64-setup.exe",
+      "size": "4,4 MB",
+      "checksum": "0ae8c809abcbeafccd9dcc20cd67028c6708ddea7d2406abd152dcfae05a8b70"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Partite più leggibili, gestione del club più chiara e inviti online più rapidi da aprire."
+        ]
+      },
+      {
+        "title": "In campo",
+        "lines": [
+          "In 2D i nomi e le indicazioni occupano meno spazio e si sovrappongono meno. La palla a due mostra il ricevitore indicato dalla cronaca. Nella replica puoi riprendere la visione dopo essere saltato a un quarto.",
+          "Giornata, Sintesi e Banco hanno comandi più chiari su telefono. Nel Banco puoi cambiare scheda anche da tastiera."
+        ]
+      },
+      {
+        "title": "Lega e carriera",
+        "lines": [
+          "Calendario, Giocatori e Statistiche sono più leggibili su schermi stretti. Le tabelle distinguono i dati in caricamento dalle statistiche ancora vuote prima della prima partita.",
+          "In Staff, Carriera, Palazzetto e Bilanci è più facile passare da un controllo all’altro con la tastiera. La Plancia e il menu di simulazione si leggono meglio nei due temi.",
+          "Il tabellone dei playoff e le pagine delle serie si consultano meglio su telefono. Il mercato estivo mostra i totali aggiornati e il gioco chiede conferma se stai per iniziare la stagione saltando le attività dell’estate."
+        ]
+      },
+      {
+        "title": "Menu e online",
+        "lines": [
+          "Le schede delle Impostazioni restano visibili su telefono. I capitoli della Guida e le schede delle Notizie si aprono da link diretti e si cambiano con le frecce della tastiera.",
+          "Il link d’invito porta subito al modulo per entrare nella stanza. Quando l’host chiude la Sala TV, la sintesi si ferma per tutti e si torna al referto. I controlli di velocità sono più grandi su telefono."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.3.1",
+    "tag": "v0.3.1",
+    "date": "26 novembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.3.1",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.3.1/Tabellino_0.3.1_x64-setup.exe",
+      "size": "4,4 MB",
+      "checksum": "be35dd7d8057b40a6d0ec70fd6eb797d44ceb79d2a744019c5cf8ba9cbab2228"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Piccole correzioni per chi gioca da allenatore con le leve separate, più un messaggio sbagliato nello spogliatoio."
+        ]
+      },
+      {
+        "title": "Da allenatore non ti chiede più cose che non puoi fare",
+        "lines": [
+          "Il banner «Prima del via» non ti chiede più di scegliere il prezzo degli abbonamenti: lo decide il GM.",
+          "Il trasloco della squadra non è più una scelta per te: la card spiega che decide il GM, senza bottoni, e in «Da fare» è solo una notizia.",
+          "Il mercato estivo resta da seguire, ma non fa più salire il contatore delle cose da decidere.",
+          "Da GM o con le leve «Tutte» non cambia niente."
+        ]
+      },
+      {
+        "title": "Spogliatoio",
+        "lines": [
+          "In off-season, se prendi la panchina, la scheda non dice più «la rosa non è fatta per la sua idea di gioco» riferendosi all'allenatore di prima. Mostra il tuo allenatore e dice che l'intesa si calcola al training camp, con la tua idea di gioco.",
+          "Nessun cambiamento alle partite e nessuna migrazione: i salvataggi della 0.3.0 si aprono come prima."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.3.0",
+    "tag": "v0.3.0",
+    "date": "26 novembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.3.0",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.3.0/Tabellino_0.3.0_x64-setup.exe",
+      "size": "4,4 MB",
+      "checksum": "842e884a3932720d65155ea81b85df2f17cdadd6c80a8a9fde35b5c905de804e"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "I playoff diventano il momento più atteso della stagione, le giornate si giocano tutte insieme (anche online) e il primo giorno ti spiega il gioco secondo il tuo ruolo."
+        ]
+      },
+      {
+        "title": "Playoff da vivere",
+        "lines": [
+          "Tabellone grafico (Lega → Playoff): le due conference a specchio con la finale e il trofeo al centro, un pallino per ogni gara, il cammino della tua squadra evidenziato. Sul telefono si scorre per turno.",
+          "Pagina di ogni serie: punteggio, gara per gara con il fattore campo, andamento, probabilità di passare il turno, precedenti in regular season e protagonisti.",
+          "Momenti a tutto schermo: apertura dei playoff con il tuo accoppiamento, serie vinta, eliminazione, presentazione delle Finali e la festa del titolo con trofeo, coriandoli nei colori del club e MVP delle finali. Si vedono una volta sola e si possono spegnere in Impostazioni.",
+          "La simulazione si ferma quando il tabellone è pronto e quando finisce una tua serie, così non ti perdi niente. «Fino al titolo» va fino in fondo.",
+          "Plancia in clima playoff: la tua serie con le gare, la prossima in casa o in trasferta, e «Intanto negli altri campi»."
+        ]
+      },
+      {
+        "title": "Giornate piene",
+        "lines": [
+          "La regular season è fatta di 82 giornate in cui giocano tutte le squadre, con giorni di riposo e qualche back-to-back. «Avanza» e «Simula» saltano i giorni di riposo e i contatori mostrano le giornate.",
+          "Giornata in diretta (in stile gestionale): tutte le partite di oggi in una schermata, con punteggio e tempo in tempo reale; puoi guardarne qualunque."
+        ]
+      },
+      {
+        "title": "Online",
+        "lines": [
+          "Tutti in campo insieme: nella giornata in diretta ogni persona allena la sua partita, al ritmo del proprio schermo.",
+          "Ingresso degli ospiti come l'host: personaggio, squadra, club e incarico con gli stessi passi; l'host aspetta che tutti abbiano finito.",
+          "Giornata a tutti pronti: quando tutti dicono «Sono pronto» parte il conto alla rovescia e la giornata passa da sola.",
+          "L'invito per il prossimo amico è sempre pronto, e la stanza sa perché la simulazione si è fermata.",
+          "Serve la 0.3.0 per tutti: chi ha una versione vecchia viene avvisato di aggiornare."
+        ]
+      },
+      {
+        "title": "Il primo giorno e la Plancia",
+        "lines": [
+          "Tutorial «Primo giorno»: il presidente ti accoglie, le tue leve diventano carte, poi un riflettore ti mostra l'interfaccia vera secondo ruolo e leve. Prima settimana guidata e consigli alla prima apertura delle schermate chiave.",
+          "«Da fare» in Plancia: una sola lista ordinata con le cose bloccanti, le scadenze e i consigli, con l'azione sulla riga; il contatore compare anche nel menu. Il bottone di simulazione dice perché è spento.",
+          "Avvisi tutti uguali: quattro toni chiari (prima di andare avanti, da decidere, per sapere, da festeggiare) e toast in coda senza perdite.",
+          "Eventi più chiari: ogni effetto dice quanto pesa, ogni scelta dice cosa succede se non decidi, e le scadenze hanno un solo formato."
+        ]
+      },
+      {
+        "title": "Interfaccia",
+        "lines": [
+          "Più grande sugli schermi grandi: scala automatica, testo più leggibile, «La mia squadra» a tre colonne sui monitor larghi.",
+          "Guida, Impostazioni, Salvataggi e Gioca online si aprono sempre fuori dalla lega; le carriere lasciate a metà non si riaprono più da sole."
+        ]
+      },
+      {
+        "title": "Altro",
+        "lines": [
+          "La sintesi della partita tiene sempre i canestri sulla sirena e quelli decisivi.",
+          "I salvataggi della 0.2.0 si aprono senza problemi: nessuna migrazione necessaria (il calendario nuovo parte dalla stagione dopo)."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.2.0",
+    "tag": "v0.2.0",
+    "date": "25 novembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.2.0",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.2.0/Tabellino_0.2.0_x64-setup.exe",
+      "size": "4,3 MB",
+      "checksum": "befdc50f943b4eee2d18f67a8ac17c1f0c760c3ec49cc1f15e46bb06bdff9eda"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "La panchina diventa intelligente, la stagione ha i suoi grandi eventi e il presidente ti tiene d'occhio tutto l'anno."
+        ]
+      },
+      {
+        "title": "Il presidente e l'esonero",
+        "lines": [
+          "Fiducia viva in stagione: ogni 20 partite il presidente rivede la sua fiducia in te in base a vittorie e rosa. Prima restava ferma a 55 fino al giudizio di fine anno; ora nella scheda Carriera vedi quando è stata aggiornata e di quanto.",
+          "Avviso del presidente: se la fiducia scende troppo arriva una notizia («il presidente è preoccupato»), una volta a stagione.",
+          "Esonero in corso d'anno: con la fiducia a terra e almeno 30 partite giocate il presidente può mandarti via anche prima della fine della stagione. È raro, non succede nella prima stagione dell'incarico e solo se l'esonero è attivo. La simulazione si ferma, la squadra passa alla CPU e le offerte nuove arrivano a fine stagione.",
+          "Online: vale anche per gli ospiti della stanza, ognuno per la sua squadra. Se uno viene esonerato, gli altri continuano a giocare senza intoppi."
+        ]
+      },
+      {
+        "title": "Eventi speciali della stagione",
+        "lines": [
+          "All-Star Weekend: gara del tiro da tre, gara delle schiacciate e partita delle stelle, con una giornata libera in calendario. La partita si può guardare e rigiocare, e c'è una schermata dedicata.",
+          "Natale in campo: il giorno di Natale ha le partite più attese del calendario, con notizie e una plancia a tema.",
+          "Infortuni visibili: chi si fa male resta a terra, arriva lo staff medico e il giocatore esce zoppicando verso la panchina.",
+          "Espulsioni: al sesto fallo il giocatore è espulso, con cronaca e segnalazione in campo."
+        ]
+      },
+      {
+        "title": "La partita dal vivo",
+        "lines": [
+          "Menu della diretta più chiaro: un solo comando principale per andare avanti, e la voce «diretta» non sta più nel menu del club.",
+          "Barra delle tattiche sempre visibile con l'avviso quando l'avversario cambia assetto.",
+          "Panchina intelligente: gli allenatori della CPU cambiano meglio, chiamano i timeout al momento giusto in base alla loro bravura e lo fanno anche nelle partite simulate.",
+          "Contropiedi più leggibili (rimessa veloce e difesa non schierata) e corsa dei giocatori più naturale.",
+          "Serate speciali: ogni giocatore ha la sua forma partita per partita, quindi più serate da 20 punti e più sorprese, senza sfasciare gli equilibri della lega."
+        ]
+      },
+      {
+        "title": "Mercato e squadra",
+        "lines": [
+          "Rinnovi in estate più chiari: per i giocatori in scadenza il gioco spiega la situazione e propone le opzioni per tenerli.",
+          "Mappa delle relazioni nella pagina «La mia squadra» e avviso «Prima del via» con le decisioni da prendere prima del primo giorno di stagione."
+        ]
+      },
+      {
+        "title": "Altro",
+        "lines": [
+          "Sistemato il sito di download: niente collegamenti a indirizzi esterni, Mac e telefono segnati come «in arrivo».",
+          "I salvataggi della 0.1.0 si aprono senza problemi: nessuna migrazione necessaria."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "date": "24 novembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.1.0",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.1.0/Tabellino_0.1.0_x64-setup.exe",
+      "size": "4,3 MB",
+      "checksum": "2cf9190745022b9bd233bf678de5bde203ff1761e2468eb3fdaa2cf878888063"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Prima versione da installare.",
+          "Tabellino sul tuo PC: si installa con un clic, senza permessi di amministratore, e si apre dal menu Start.",
+          "Aggiornamenti automatici: quando esce una versione nuova il gioco te lo dice e si aggiorna con un clic. Le tue leghe restano dove sono.",
+          "Salvataggi al sicuro: prima di ogni aggiornamento il gioco crea un punto di ripristino di ogni lega. Da Salvataggi puoi esportarle tutte insieme in un file .tabellino.",
+          "Online con gli amici: se qualcuno ha una versione diversa del gioco, la stanza lo dice chiaramente e spiega chi deve aggiornare.",
+          "Stanza online più chiara: l'invito sta in cima con il codice in grande e il tempo che manca alla scadenza; un codice scaduto si rinnova con un clic. Per entrare basta il codice di sei caratteri, e chiudere una stanza con amici dentro chiede conferma."
+        ]
+      }
+    ]
+  }
+];
