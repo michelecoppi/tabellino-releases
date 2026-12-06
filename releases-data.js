@@ -1,5 +1,144 @@
 window.tabellinoReleases = [
   {
+    "version": "0.6.5",
+    "tag": "v0.6.5",
+    "date": "5 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.6.5",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.6.5/Tabellino_0.6.5_x64-setup.exe",
+      "size": "6,4 MB",
+      "checksum": "abecbb4b0aad03fae01c8270db5f7933c10278a6ed1514d5f3cd0c4e4964d666"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Rinnovi. Scegli stipendio e durata prima di inviare l’offerta. Vedi quanto puoi offrire, la richiesta del giocatore e il costo totale. Se sei allenatore con leve separate, la proposta passa dal GM.",
+          "Storie e rivalità. La partita in evidenza ha un tabellone dedicato. Le schede delle rivalità mostrano quante serie ha vinto ciascuna squadra.",
+          "Staff. I tre ruoli hanno schede dedicate. Per ogni candidato puoi confrontare la spesa alla firma e lo stipendio annuale.",
+          "Online. Per entrare nella stessa stanza, host e ospiti devono aggiornare alla 0.6.5."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.6.4",
+    "tag": "v0.6.4",
+    "date": "4 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.6.4",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.6.4/Tabellino_0.6.4_x64-setup.exe",
+      "size": "6,4 MB",
+      "checksum": "a078d48b8ea3983791f7885f3a4bfd28fb4edf68538e337a611514a03b092546"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "L’intesa si costruisce in campo. Cambiano anche le schermate della crescita, il ritiro estivo e il fine settimana dell’All-Star."
+        ]
+      },
+      {
+        "title": "Affiatamento e partite",
+        "lines": [
+          "L’intesa tra compagni cresce con i minuti giocati insieme. La mappa dei rapporti mostra l’affiatamento e il tempo condiviso in campo.",
+          "Nelle giornate di playoff in diretta, le partite della CPU avanzano anche mentre alleni la tua squadra."
+        ]
+      },
+      {
+        "title": "Crescita e fine stagione",
+        "lines": [
+          "La schermata Crescita separa il resoconto dai piani individuali e dal cambio di ruolo.",
+          "Il ritiro estivo ha una schermata aggiornata con le scelte a disposizione e i loro effetti."
+        ]
+      },
+      {
+        "title": "All-Star e online",
+        "lines": [
+          "Le schermate dell’All-Star danno più spazio alle gare e ai risultati. La gara delle schiacciate gestisce gli spareggi e li riporta nelle notizie.",
+          "Per entrare nella stessa stanza, host e ospiti devono aggiornare alla 0.6.4."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.6.3",
+    "tag": "v0.6.3",
+    "date": "4 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.6.3",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.6.3/Tabellino_0.6.3_x64-setup.exe",
+      "size": "6,4 MB",
+      "checksum": "70ba21f18574316965696cdb163dbc9eb8aca55097011850957aee737e4a9bdf"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Nuova sala online, una Gazzetta più leggibile e più spazio ai protagonisti della stagione."
+        ]
+      },
+      {
+        "title": "Online",
+        "lines": [
+          "La sala mostra le partite della giornata, la tua avversaria e quanti ospiti sono collegati e pronti.",
+          "I comandi per avanzare il calendario si disattivano durante una diretta o quando un ospite sta creando il personaggio.",
+          "Per entrare nella stessa stanza, host e ospiti devono aggiornare alla 0.6.3."
+        ]
+      },
+      {
+        "title": "Notizie e premi",
+        "lines": [
+          "La prima pagina della Gazzetta segue i risultati e le notizie della lega. Il termometro mostra la forma delle squadre nelle ultime gare.",
+          "I filtri delle notizie occupano meno spazio sul telefono.",
+          "Le schede dei premi mettono in evidenza l’MVP, i finalisti e il campione. Durante la cerimonia puoi vedere quanti premi sono già stati svelati."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.6.2",
+    "tag": "v0.6.2",
+    "date": "4 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.6.2",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.6.2/Tabellino_0.6.2_x64-setup.exe",
+      "size": "6,4 MB",
+      "checksum": "23b7c2818a89a402de88164a1e6babd87ab709d6c8dd601bd749a6d3931d90a7"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Movimenti più fluidi, palla più credibile e un’arena 3D che si adatta al computer."
+        ]
+      },
+      {
+        "title": "Partite",
+        "lines": [
+          "Tiri, appoggi, schiacciate, stoppate, passaggi e palleggi in 3D usano movimenti registrati dal vero. Anche allenatori e panchine hanno nuove animazioni.",
+          "I movimenti brevi sono meno bruschi e dopo il replay la partita riprende dalla fine dell’azione originale.",
+          "La palla segue il portatore anche in 2D. I palleggi toccano il parquet al momento del suono e i rimbalzi sul ferro seguono traiettorie più naturali.",
+          "Se l’arena 3D rallenta, prova la qualità media. Se la fluidità resta bassa, la partita prosegue sul campo 2D.",
+          "Il calendario usa la stessa numerazione delle giornate in tutte le schermate. Il referto di fine partita mostra il confronto tattico."
+        ]
+      },
+      {
+        "title": "Mondo e interfaccia",
+        "lines": [
+          "La pagina del Mondiale è stata ridisegnata. I trofei della lega e del Mondiale hanno nuove illustrazioni e il palazzetto celebra il titolo della squadra di casa.",
+          "Nuove icone per la Plancia, le Notizie, il Mercato e i comandi della partita."
+        ]
+      },
+      {
+        "title": "Online",
+        "lines": [
+          "Per entrare nella stessa stanza, host e ospiti devono aggiornare alla 0.6.2."
+        ]
+      }
+    ]
+  },
+  {
     "version": "0.6.1",
     "tag": "v0.6.1",
     "date": "3 dicembre 2026",
