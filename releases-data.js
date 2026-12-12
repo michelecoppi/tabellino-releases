@@ -1,5 +1,58 @@
 window.tabellinoReleases = [
   {
+    "version": "0.6.6",
+    "tag": "v0.6.6",
+    "date": "9 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.6.6",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.6.6/Tabellino_0.6.6_x64-setup.exe",
+      "size": "6,5 MB",
+      "checksum": "4d31e0e45d5326a2deb8d33f5bac1417deb6718d018e7488694e21b0a9da6932"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Un mercato dove la parola conta e una lega che ricorda i suoi numeri."
+        ]
+      },
+      {
+        "title": "Mercato",
+        "lines": [
+          "Promesse. Nelle offerte e nei rinnovi puoi promettere un posto da titolare, i minuti, i playoff, di tenere un amico o di non cederlo. Mantenerle alza la tua credibilità, romperle la abbassa e scontenta il giocatore.",
+          "Bonus nei contratti. All-Star, quintetti, premi, playoff, finale e partite giocate, fino al 15% dello stipendio. Quelli probabili contano nel monte stipendi.",
+          "Buyout. Dopo la scadenza degli scambi puoi accordarti con un veterano per tagliarlo con meno dead money. Il taglio normale si può spalmare su più anni.",
+          "Osservati. Segui fino a 30 giocatori con la stella «Osserva»: ti avvisiamo per free agency, scambi, tagli, infortuni lunghi e richieste di cessione.",
+          "Trattative più vere. Le stelle nel pieno non accettano meno di quanto prendevano, all’ultimo turno non firmano per poco e i giovani preferiscono contratti brevi."
+        ]
+      },
+      {
+        "title": "Numeri e storia",
+        "lines": [
+          "Albo dei record. Massimi di partita, di stagione e di carriera della lega e di ogni squadra, in Statistiche › Record.",
+          "Partite di un giocatore. Nella scheda giocatore, la tabella partita per partita.",
+          "Graduatoria di forza. In Classifica › Forza, ogni settimana, con salite e discese. Prima della prima giornata arriva il pronostico della stagione.",
+          "Quintetti. Minuti, +/- e rendimento di ogni quintetto, nella squadra e in diretta.",
+          "Tattiche salvate. Fino a 5 piani per squadra, pronti da richiamare in prepartita e in diretta."
+        ]
+      },
+      {
+        "title": "Schermate",
+        "lines": [
+          "La scheda giocatore ha il pannello «Parenti» con fratelli, cugini, genitori e figli.",
+          "I pallini delle serie playoff sono tutti uguali e centrati.",
+          "Le targhette del quintetto sul campo non si coprono più e restano dentro il parquet anche su schermi stretti."
+        ]
+      },
+      {
+        "title": "Online",
+        "lines": [
+          "Per entrare nella stessa stanza, host e ospiti devono aggiornare alla 0.6.6."
+        ]
+      }
+    ]
+  },
+  {
     "version": "0.6.5",
     "tag": "v0.6.5",
     "date": "5 dicembre 2026",
