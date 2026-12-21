@@ -1,5 +1,30 @@
 window.tabellinoReleases = [
   {
+    "version": "0.7.1",
+    "tag": "v0.7.1",
+    "date": "21 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.7.1",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.7.1/Tabellino_0.7.1_x64-setup.exe",
+      "size": "6,6 MB",
+      "checksum": "13cbd3decf1cc38a9fbe241715517bf9258bbc4fea2fba9bff9fe41d5efc4a5f"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Segui la corsa ai playoff, confronta i rinforzi e gestisci la rosa senza perdere il punto in cui eri.",
+          "Carriera. Quando scegli una franchigia puoi vedere quali rose sono affini al tuo stile e quali richiedono più lavoro. Puoi anche partire dalle meno affini.",
+          "Rosa. Filtra titolari e riserve, controlla morale e contratti e scambia i ruoli nel quintetto. I volti dei giocatori sono centrati anche su telefono.",
+          "Mercato. Confronta i candidati con i giocatori che hai già e scopri quali ruoli hanno bisogno di rinforzi.",
+          "Stagione. Segui posizione e distacchi, esplora le ultime dieci partite sul grafico e controlla i progressi verso gli obiettivi. Il calendario evidenzia derby, rivincite e scontri diretti.",
+          "Navigazione. La ricerca rapida ti porta alle schede. Tornando all’elenco ritrovi filtri, ordinamento e posizione.",
+          "Dentro la lega. Aggiornati la crescita degli allenatori, le scelte tattiche delle squadre CPU e i criteri dei premi. Più informazioni per lo scouting, il draft e la lettura delle statistiche."
+        ]
+      }
+    ]
+  },
+  {
     "version": "0.7.0",
     "tag": "v0.7.0",
     "date": "21 dicembre 2026",
