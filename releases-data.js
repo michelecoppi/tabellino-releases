@@ -1,5 +1,80 @@
 window.tabellinoReleases = [
   {
+    "version": "0.7.0",
+    "tag": "v0.7.0",
+    "date": "21 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.7.0",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.7.0/Tabellino_0.7.0_x64-setup.exe",
+      "size": "6,5 MB",
+      "checksum": "f9db107e4c1f98acb568f316abb7f82ea2951f60601639f489ad54a18723deb6"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Un mondo che pesa sulla partita, più storie da vivere e città più belle."
+        ]
+      },
+      {
+        "title": "Il mondo conta",
+        "lines": [
+          "Trasferte e clima. Distanza fra le sedi, giorni di riposo, quota e clima del palazzetto cambiano un po’ la fatica degli ospiti. L’effetto è piccolo (al massimo lo 0,1% sul consumo di energia) e vale anche per le squadre CPU.",
+          "Derby dalla mappa. Confini, fiumi e passi creano derby con un nome: di frontiera, delle due rive, del passo. Li trovi in Storie e rivalità e nel Calendario; in diretta le curve sono più calde.",
+          "Obiettivi di lega e di Stato. In Carriera scegli fra la priorità della lega e quella dello Stato del tuo club: vivaio, difesa o spettacolo. Rispettarla dà XP.",
+          "Tipi di mondo. Arcipelago, altopiano, delta e valle hanno rilievi e regole di viaggio diversi. In Nuova carriera → Avanzate vedi subito che mondo esce dal numero scelto."
+        ]
+      },
+      {
+        "title": "Storie e premi",
+        "lines": [
+          "Più storie con scelta. Dodici nuove storie nate dalla situazione: veterani, matricole, agenti, rientri, capitano, prospetti, stelle, teste calde, derby, scadenza degli scambi. Ne arrivano al massimo tre a stagione e in Plancia c’è il riepilogo.",
+          "Corse ai premi. La nuova schermata mostra ogni settimana i podi di MVP, miglior difensore, matricola e sesto uomo, con chi sale e chi scende, e i record che qualcuno sta per battere. Se sei in corsa, la storia ti chiede come gestirla."
+        ]
+      },
+      {
+        "title": "Carriera e club",
+        "lines": [
+          "XP più discreta. Un piccolo indicatore accanto all’obiettivo al posto della fascia a tutta larghezza, e un solo avviso quando guadagni molto. Ti diciamo quando un corso diventa disponibile.",
+          "Aspetto in una finestra. In Carriera «Cambia aspetto» apre una finestra a sezioni (Abito, Corpo, Capelli e barba, Volto), con il salvataggio sempre a portata.",
+          "Divise davanti e dietro. L’anteprima del club, il palazzetto e la carta da condividere mostrano la maglia con il numero sul petto e sulla schiena."
+        ]
+      },
+      {
+        "title": "Partita",
+        "lines": [
+          "Contatti veri. Spinte, tagliafuori, sfondamenti e cadute con le mani sul parquet e la rialzata. Sfondamenti, falli difensivi e palle perse in penetrazione dipendono da posizione e intensità."
+        ]
+      },
+      {
+        "title": "Città e palazzetto",
+        "lines": [
+          "Piano urbano. Piazze, parchi, viali alberati, lungofiume e mercati; quartieri storici, operai, residenziali e direzionali secondo il carattere del Paese.",
+          "Edifici e arredo. Altezze, tetti e colori diversi per zona, marciapiedi, panchine, segnali, persone, barche e gru dove il club ha un cantiere.",
+          "Rive e colture. Sponde più morbide e campi nitidi."
+        ]
+      },
+      {
+        "title": "Schermate",
+        "lines": [
+          "Le schede dell’Identità del club hanno più respiro; i numeri del Calendario si leggono meglio e le finestre non coprono più il titolo."
+        ]
+      },
+      {
+        "title": "Online",
+        "lines": [
+          "Per entrare nella stessa stanza, host e ospiti devono aggiornare alla 0.7.0."
+        ]
+      },
+      {
+        "title": "Salvataggi",
+        "lines": [
+          "Le leghe esistenti si aprono come prima. I derby, le città e il tipo di mondo si ricalcolano dal seme."
+        ]
+      }
+    ]
+  },
+  {
     "version": "0.6.6",
     "tag": "v0.6.6",
     "date": "9 dicembre 2026",
