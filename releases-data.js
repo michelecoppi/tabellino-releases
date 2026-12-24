@@ -1,5 +1,95 @@
 window.tabellinoReleases = [
   {
+    "version": "0.8.0",
+    "tag": "v0.8.0",
+    "date": "24 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.8.0",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.8.0/Tabellino_0.8.0_x64-setup.exe",
+      "size": "6,8 MB",
+      "checksum": "f373f40a348d8153f13beda6cf99531ae2fddde85aa08655c77dbad482aeacdf"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Partite più vere, talenti da scoprire e avversari che pensano con la loro testa."
+        ]
+      },
+      {
+        "title": "Partita",
+        "lines": [
+          "Finali veri. Chi è sotto accelera e cerca la tripla, chi è sopra consuma il cronometro. Fallo tattico, fallo sul +3 e ultimo tiro sono scelte della panchina.",
+          "Il possesso ragiona. Prima la giocata, poi la risposta della difesa, poi il tiro. Gli schemi contano di più, soprattutto quello giusto contro quella difesa.",
+          "Grandi serate con un perché. Partite decisive, rivincite, strisce e compagni infortunati possono accendere un giocatore. Lo leggi sul tabellone e in «Come si è decisa».",
+          "In campo. Palla a due, rimesse con la finta, finte di tiro, post basso, tagli alle spalle e tagliafuori. La bravura si vede dai gesti e i mancini tirano con la sinistra.",
+          "Regia. In 3D la camera è più vicina quando l’attacco è schierato e, a gioco fermo, inquadra volti, panchine e la curva.",
+          "Campo 2D. Gli arbitri sono magliette a righe, non più cerchi simili a palloni. Punteggio e cronaca segnano il canestro appena la palla entra."
+        ]
+      },
+      {
+        "title": "Talenti e storie",
+        "lines": [
+          "Talento nascosto. Anche una scelta bassa o un giocatore non scelto può diventare un campione, se trova l’occasione. Lo staff segnala chi seguire, ma spesso si sbaglia.",
+          "Stagione della vita. Ogni tanto un giocatore maturo esplode, con un motivo. L’anno dopo il salto resta oppure rientra: decidi tu se pagarlo.",
+          "La sua strada. La scheda racconta da dove viene un giocatore e chi l’ha lasciato andare. In Notizie trovi le rivincite e il draft riletto."
+        ]
+      },
+      {
+        "title": "Squadre della CPU",
+        "lines": [
+          "Allenatori. Scelgono lo stile, lo correggono durante l’anno e preparano piani contro di te, anche nei playoff.",
+          "General manager. Seguono un progetto: titolo, crescita o ricostruzione. Scambiano fra loro da metà dicembre alla scadenza e ogni scambio dice che cosa cercavano.",
+          "Club. Decidono staff, palazzetto, prezzi e sponsor con le tue stesse regole. La pagina di ogni squadra spiega le scelte."
+        ]
+      },
+      {
+        "title": "Mercato",
+        "lines": [
+          "Tavolo degli scambi. Le due rose di fronte, con volti e stipendi. Una barra sempre in vista dice se accettano o quanto manca per rispettare le regole salariali.",
+          "Movimenti. Una scheda per ogni scambio, con chi va dove e perché. Le firme importanti sono in evidenza e le tue mosse hanno il colore del club.",
+          "Rinnovi. Per ogni contratto in scadenza vedi se estendere ora, aspettare l’estate o se rischi di perderlo, con il motivo.",
+          "Free agent. Carta e impatto sulla rosa stanno insieme; su telefono l’elenco è a schede.",
+          "Giorno della scadenza. Conto alla rovescia nelle ultime 10 giornate, poi gli scambi da svelare uno alla volta."
+        ]
+      },
+      {
+        "title": "Draft ed estate",
+        "lines": [
+          "Draft più chiaro. Una sola schermata, con i prospetti e il pulsante per scegliere subito in vista, la conferma prima della scelta e nessun tempo che scade se giochi da solo.",
+          "Panchine. Prima del draft c’è una tappa per restare o ascoltare altre squadre. Vedi le offerte senza lasciare il tuo posto.",
+          "Mercato estivo più comodo. Volti, decisioni urgenti in cima e il comando per andare avanti sempre in basso, anche su telefono.",
+          "Corretto. Le offerte estive non partono più sotto il minimo, le rifirme non nascono già bloccate e i giorni sono contati ovunque allo stesso modo. Il potenziale stimato non scende più sotto l’overall."
+        ]
+      },
+      {
+        "title": "Aspetto",
+        "lines": [
+          "Giocatori in 3D. Volti, capelli e maglie si vedono in campo e si cambiano dall’Identità del club.",
+          "Scarpe e accessori. Ogni giocatore ha i suoi: scarpe, calze, manicotti, fasce, polsini e ginocchiere. Puoi sceglierli tu per tutta la rosa.",
+          "Stemmi nuovi. Simboli, colori e mascotte diversi per ogni squadra.",
+          "Pubblico vivo. Tifosi con sciarpe e maglie del club che reagiscono alle azioni. Se la squadra va male, restano posti vuoti.",
+          "Palazzetti con un carattere. In 3D ogni squadra gioca nel suo: mattoni, cemento, vetro o legno, con tribune di forma diversa e il nome vero sui cartelloni. Si vedono i lavori finiti, gli stendardi dei titoli e le maglie ritirate; all’inizio e alla fine la camera li mostra dall’alto.",
+          "Un parquet per squadra. Nelle leghe nuove due rivali di division non hanno mai lo stesso campo."
+        ]
+      },
+      {
+        "title": "Online",
+        "lines": [
+          "Gli ospiti possono cambiare volti, scarpe e accessori della propria squadra.",
+          "Per entrare nella stessa stanza, host e ospiti devono aggiornare alla 0.8.0."
+        ]
+      },
+      {
+        "title": "Salvataggi",
+        "lines": [
+          "Le leghe esistenti si aprono e continuano come prima. Tengono i loro colori e la forma dello stemma: simboli e abbinamenti nuovi arrivano con le leghe nuove.",
+          "Nelle leghe già iniziate i talenti nascosti arrivano con le prossime classi del draft e le stagioni della vita dalla prossima stagione."
+        ]
+      }
+    ]
+  },
+  {
     "version": "0.7.1",
     "tag": "v0.7.1",
     "date": "21 dicembre 2026",
