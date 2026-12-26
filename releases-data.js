@@ -1,5 +1,98 @@
 window.tabellinoReleases = [
   {
+    "version": "0.9.0",
+    "tag": "v0.9.0",
+    "date": "26 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v0.9.0",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v0.9.0/Tabellino_0.9.0_x64-setup.exe",
+      "size": "7,4 MB",
+      "checksum": "8530cfd63cddd8921487dfd7de69156f85bd3bdb91b2382b2e1c0dbc65a9dc12"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Le persone contano: spogliatoio, amici e avversari hanno una storia, e ogni squadra gioca a modo suo."
+        ]
+      },
+      {
+        "title": "Rapporti",
+        "lines": [
+          "Lo spogliatoio ricorda. Titoli vinti insieme, litigi, maestri e separazioni restano fra i giocatori. Nella pagina «Rapporti» leggi chi è legato a chi e perché.",
+          "Che cosa pensano di te. Promesse, minuti e scambi cambiano l’opinione di ogni giocatore. Ti segue da un club all’altro e pesa su rinnovi e free agent.",
+          "Prima di confermare. Uno scambio o un taglio ti dice chi ci resterà male.",
+          "Una mossa al mese. Cena di squadra, un discorso a un gruppo, un veterano che fa da maestro o due rivali da riavvicinare. Può anche andare male, e si sente in campo.",
+          "Voci. Ogni tanto ne gira una fra amici: decidi tu se spegnerla."
+        ]
+      },
+      {
+        "title": "Scambi a tre squadre",
+        "lines": [
+          "Trova una terza squadra quando gli stipendi non tornano. Il tavolo mostra chi va dove e che cosa ne pensa ognuno.",
+          "Anche le squadre della CPU scambiano a tre, fra loro e con te."
+        ]
+      },
+      {
+        "title": "Squadre che si riconoscono",
+        "lines": [
+          "Ogni squadra gioca a modo suo. Allenatore, stile e rosa decidono giocate, difesa e schemi. In «Stile di gioco» il riquadro «In campo vedrai» ti dice cosa aspettarti.",
+          "Più giocate. Consegnato, corna, taglio dal gomito e uscita dai blocchi si aggiungono a quelle di prima.",
+          "Difesa a zona. È la sesta difesa, anche per te: ferma chi gioca sulla stella, soffre i tiratori.",
+          "Marcature vere. Il miglior difensore va sulla stella e l’attacco cerca chi difende male.",
+          "Schemi disegnati. Dopo un timeout e sull’ultimo tiro la squadra gioca uno schema con un nome.",
+          "La panchina avversaria impara. Se ripeti sempre la stessa giocata, la difesa la capisce.",
+          "Le partite già giocate non cambiano. Quelle in corso finiscono con le regole di prima."
+        ]
+      },
+      {
+        "title": "Partita",
+        "lines": [
+          "Niente più azioni saltate. Se chiedi un timeout o un cambio in pausa, il campo finisce prima il possesso in corso. Prima la palla poteva passare agli avversari di colpo, a volte anche dopo una serie di cambi.",
+          "Palla a due sempre in scena. «Gioca» apre i quintetti e la partita comincia con «Salto a due». In 3D l’azione aspetta che l’arena sia pronta.",
+          "2× più leggibile. I giocatori non sembrano più teletrasportarsi: si accorciano soprattutto le attese, le corse meno.",
+          "Chiamata del Coach al momento giusto. Arriva dopo l’azione e non svela più un canestro in anticipo.",
+          "Campo fermo. Il tabellone non sposta più il campo quando compaiono i 24 secondi o un parziale.",
+          "Gesti nuovi in 3D. Arresto in due tempi, passo saltato, finta e passo sotto. Chi blocca corre al suo posto e tiene l’urto, chi subisce uno sfondamento cade all’impatto.",
+          "Quintetti in stile TV. Prima della palla a due, le due squadre una di fronte all’altra con la posta in gioco."
+        ]
+      },
+      {
+        "title": "Primo giorno e interfaccia",
+        "lines": [
+          "Si comincia subito. Un solo benvenuto, poi impari facendo: stile, quintetto, prima partita. Il resto viene spiegato quando serve.",
+          "Più ordine. Spazi uguali ovunque, pulsanti disegnati per il gioco e al massimo un avviso sopra la pagina.",
+          "Il mio club ha tre schede: Aspetto, Società e Bacheca. Il nome si cambia dalla testata.",
+          "La sua strada mostra la carriera di un giocatore su una linea, con le tappe più importanti.",
+          "Trofei nuovi, volti e capelli più curati."
+        ]
+      },
+      {
+        "title": "Lega",
+        "lines": [
+          "Conti più giusti. I ricavi seguono le città vere della lega e meno squadre chiudono in perdita.",
+          "Emergenza infortuni. Con meno di 8 giocatori sani puoi firmarne uno in più, anche nei playoff.",
+          "Premi della settimana e del mese sulle partite di quel periodo, non sulla media di stagione.",
+          "Storie più varie durante l’anno, e nessun infortunato convocato all’All-Star Game."
+        ]
+      },
+      {
+        "title": "Online",
+        "lines": [
+          "Fra amici. Bilancio degli scontri fra due persone, pronostico sul prossimo e «La nostra storia» da condividere.",
+          "Scambi a tre fra persone: si chiudono solo se accettano tutti.",
+          "Per entrare nella stessa stanza, host e ospiti devono aggiornare alla 0.9.0."
+        ]
+      },
+      {
+        "title": "Salvataggi",
+        "lines": [
+          "Le leghe esistenti si aprono e continuano. Vengono convertite al nuovo formato e pesano meno; dopo l’aggiornamento non si riaprono con una versione vecchia del gioco."
+        ]
+      }
+    ]
+  },
+  {
     "version": "0.8.0",
     "tag": "v0.8.0",
     "date": "24 dicembre 2026",
