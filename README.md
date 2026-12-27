@@ -9,7 +9,7 @@ Questo repository contiene **solo gli installer per Windows** e la pagina di dow
 - Pagina di download: <https://michelecoppi.github.io/tabellino-releases/>
 - Tutte le versioni: <https://github.com/michelecoppi/tabellino-releases/releases>
 
-Requisiti: Windows 10 o 11 a 64 bit, circa 10 MB di spazio (installer da circa 5 MB). Scarica il file che finisce con `-setup.exe` e avvialo.
+Requisiti: Windows 10 o 11 a 64 bit, circa 15 MB di spazio (installer da circa 7,5 MB). Scarica il file che finisce con `-setup.exe` e avvialo.
 
 ## Primo avvio: l'avviso di Windows
 
@@ -54,4 +54,4 @@ Su PowerShell: `$env:TABELLINO_SITE_DIR = '.'; node scripts/sync-releases.mjs`.
 
 Controlla il diff e committa `index.html` e `releases-data.js` insieme. La pagina non richiede chiamate all’API di GitHub durante la navigazione, e il link «Controlla la release più recente su GitHub» rimane disponibile. Il manifest dell’updater del gioco non è gestito da questo script.
 
-Le schermate in `assets/` si rigenerano con `capture.mjs` dal monorepo del gioco.
+Schermate, video e anteprima dei link in `assets/` si rigenerano con `capture.mjs` dal monorepo del gioco (`TABELLINO_SITE_DIR` indica questo clone).

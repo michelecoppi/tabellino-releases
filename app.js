@@ -67,6 +67,30 @@
   window.addEventListener('hashchange', openHash);
   openHash();
 
+  // Video di apertura: parte da solo solo se è in vista e se chi guarda non ha chiesto meno movimento
+  // o meno dati. Senza JavaScript restano i comandi del browser.
+  var video = document.getElementById('hero-video');
+  var toggle = document.getElementById('video-toggle');
+  if (video && toggle && 'IntersectionObserver' in window) {
+    var saveData = navigator.connection && navigator.connection.saveData;
+    var wanted = !matchMedia('(prefers-reduced-motion: reduce)').matches && !saveData;
+    var play = function () { var p = video.play(); if (p) p.catch(function () {}); };
+    var label = function () { toggle.textContent = video.paused ? 'Guarda' : 'Pausa'; };
+    video.controls = false;
+    toggle.hidden = false;
+    label();
+    video.addEventListener('play', label);
+    video.addEventListener('pause', label);
+    toggle.addEventListener('click', function () {
+      wanted = video.paused;
+      if (wanted) play(); else video.pause();
+    });
+    new IntersectionObserver(function (entries) {
+      if (!entries[entries.length - 1].isIntersecting) video.pause();
+      else if (wanted) play();
+    }, { threshold: 0.25 }).observe(video);
+  }
+
   var dialog = document.getElementById('zoom');
   var caption = document.getElementById('zoom-title');
   var picture = document.getElementById('zoom-image');

@@ -22,7 +22,7 @@
     <div class="wrap masthead-inner">
       <a class="wordmark" href="#top" aria-label="Tabellino, inizio"><img src="assets/favicon.svg" width="32" height="32" alt="">Tabellino</a>
       <nav class="nav" aria-label="Navigazione principale">
-        <a href="#gioco">Il gioco</a><a href="#novita">Novità</a><a href="#guida">Supporto</a>
+        <a href="#gioco">Il gioco</a><a href="#mestieri">Mestieri</a><a href="#novita">Novità</a><a href="#guida">Supporto</a>
       </nav>
       <a class="button button-sm" href="#scarica">Scarica</a>
     </div>
@@ -44,8 +44,11 @@
         </div>
         <figure class="broadcast">
           <div class="broadcast-head"><span><span class="live-dot" aria-hidden="true"></span> Dalla partita</span><span>Visuale 3D</span></div>
-          <a class="broadcast-image" href="#arena" aria-label="Esplora la schermata dell’arena 3D"><img src="assets/schermata-arena.webp" width="1440" height="900" alt="Replay di una schiacciata nell’arena 3D di Tabellino, con punteggio e pubblico" fetchpriority="high"></a>
-          <figcaption class="broadcast-foot"><span>Tabellino <b> / </b> Arena</span><span>Immagine dal gioco</span></figcaption>
+          <div class="broadcast-image">
+            <video id="hero-video" src="assets/partita.mp4" poster="assets/partita-poster.webp" width="1152" height="648" muted loop playsinline controls preload="none" aria-label="Nove secondi di partita in 3D, senza audio: una schiacciata con il replay e un contropiede"></video>
+            <button class="video-toggle" id="video-toggle" type="button" hidden>Pausa</button>
+          </div>
+          <figcaption class="broadcast-foot"><span>Tabellino <b> / </b> Arena</span><span>Ripreso dal gioco</span></figcaption>
         </figure>
       </div>
     </section>
@@ -73,10 +76,60 @@
       </div>
     </section>
 
+    <section class="roles section-pad" id="mestieri" aria-labelledby="roles-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">02 / Due mestieri</p><h2 id="roles-title">GM o allenatore?</h2></div>
+          <p>Con le leve «Separate» ogni scelta ha un solo proprietario: tu fai il tuo mestiere, l’altro lo fa la CPU. Oppure tieni «Tutte» e comandi da solo.</p>
+        </div>
+        <div class="roles-grid">
+          <article class="role">
+            <p class="eyebrow">General manager</p>
+            <h3>Costruisci il club.</h3>
+            <ul>
+              <li><strong>Decidi tu</strong> mercato, contratti, draft, scouting, staff, palazzetto e città.</li>
+              <li><strong>Chiedi all’allenatore</strong> più minuti o riposo per un giocatore. Può dirti di no.</li>
+              <li><strong>Guardi dalla tribuna</strong> chi è in scadenza e i giovani da seguire.</li>
+            </ul>
+            <img loading="lazy" src="assets/mestiere-gm.webp" width="528" height="164" alt="Plancia del GM: lo stile di gioco lo decide l’allenatore, ma il GM può indicarne uno">
+          </article>
+          <article class="role">
+            <p class="eyebrow">Allenatore</p>
+            <h3>Guida la squadra.</h3>
+            <ul>
+              <li><strong>Decidi tu</strong> stile, quintetto, allenamento, spogliatoio e comandi in diretta.</li>
+              <li><strong>Il GM ti parla</strong> del progetto e a volte chiede un parere. Con «Tienilo» quel giocatore per un po’ non si cede.</li>
+              <li><strong>Prepari le partite importanti</strong>, o le lasci al vice.</li>
+            </ul>
+            <img loading="lazy" src="assets/mestiere-allenatore.webp" width="528" height="205" alt="Plancia dell’allenatore: il GM spiega che il club ricostruisce e punta sui giovani">
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="game section-pad" id="mondo" aria-labelledby="world-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">03 / Il tuo mondo</p><h2 id="world-title">Una lega che non esiste altrove.</h2></div>
+          <p>Città, squadre e giocatori sono inventati per la tua lega. Ti piace un mondo? Con lo stesso seed lo ritrovi uguale.</p>
+        </div>
+        <div class="world-grid">
+          <figure>
+            <a href="assets/schermata-palazzetto.webp" data-zoom="Il palazzetto in 3D"><img loading="lazy" src="assets/mondo-palazzetto.webp" width="1000" height="562" alt="Palazzetto in 3D visto dall’alto, con tribune piene, parquet e piazza con fontana"></a>
+            <figcaption><h3>Il tuo palazzetto.</h3><p>Forma, parquet e colori sono del tuo club. Giralo in 3D e guarda quanti tifosi aspetti alla prossima.</p></figcaption>
+          </figure>
+          <figure>
+            <a href="assets/schermata-citta.webp" data-zoom="La città in 3D"><img loading="lazy" src="assets/mondo-citta.webp" width="1000" height="562" alt="Plastico 3D della città con fiume, montagna, quartieri e luoghi numerati"></a>
+            <figcaption><h3>La tua città.</h3><p>Quartieri, luoghi simbolo e tifosi con una loro storia. E se un confine segue un fiume, può nascere il Derby delle due rive.</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section class="releases section-pad" id="novita" aria-labelledby="release-title">
       <div class="wrap">
         <div class="section-head">
-          <div><p class="eyebrow">02 / Diario di sviluppo</p><h2 id="release-title">Cosa cambia in campo.</h2></div>
+          <div><p class="eyebrow">04 / Diario di sviluppo</p><h2 id="release-title">Cosa cambia in campo.</h2></div>
           <p>Le novità della versione attuale in chiaro; tutte le altre nel registro delle release.</p>
         </div>
         <div id="release-featured">
@@ -106,7 +159,7 @@
 
     <section class="download section-pad" id="scarica" aria-labelledby="download-title">
       <div class="wrap download-grid">
-        <div><p class="eyebrow">03 / Download</p><h2 id="download-title">Ci vediamo sul parquet.</h2><p class="download-sub">Tabellino è disponibile per Windows 10 e 11 a 64 bit. Puoi iniziare in solitaria senza account.</p></div>
+        <div><p class="eyebrow">05 / Download</p><h2 id="download-title">Ci vediamo sul parquet.</h2><p class="download-sub">Tabellino è disponibile per Windows 10 e 11 a 64 bit. Puoi iniziare in solitaria senza account.</p></div>
         <div class="download-box">
           <!-- release-panel:start -->
           <p class="release-tag">Windows · x64</p>
@@ -114,6 +167,7 @@
           <p class="download-meta">7,5 MB · 27 dicembre 2026</p>
           <details class="checksum"><summary>SHA-256 del file</summary><code>d3d0b0208e8ee4672395dce20d9eea453e6f5818e22c6ab42625c1f496de3972</code></details>
           <!-- release-panel:end -->
+          <p class="download-note"><strong>Al primo avvio</strong> Windows può mostrare «Windows ha protetto il PC», perché l’installer non ha una firma di codice. Per procedere: <em>Ulteriori informazioni</em>, poi <em>Esegui comunque</em>. <a href="#primo-avvio">Perché succede</a></p>
           <a class="text-link" href="https://github.com/michelecoppi/tabellino-releases/releases/latest">Controlla la release più recente su GitHub</a>
         </div>
       </div>
@@ -121,7 +175,7 @@
 
     <section id="guida" class="support section-pad" aria-labelledby="support-title">
       <div class="wrap support-grid">
-        <div><p class="eyebrow">04 / Supporto</p><h2 id="support-title">Prima di entrare.</h2><p>Hai trovato un problema? <a href="https://github.com/michelecoppi/tabellino-releases/issues">Apri una segnalazione su GitHub</a> con versione del gioco, Windows e passi per riprodurlo.</p></div>
+        <div><p class="eyebrow">06 / Supporto</p><h2 id="support-title">Prima di entrare.</h2><p>Hai trovato un problema? <a href="https://github.com/michelecoppi/tabellino-releases/issues">Apri una segnalazione su GitHub</a> con versione del gioco, Windows e passi per riprodurlo.</p></div>
         <div class="questions">
           <details id="primo-avvio"><summary>Perché Windows mostra un avviso?</summary><p>L’installer iniziale non ha una firma di codice Windows. Scaricalo dalla pagina ufficiale di GitHub; se il file non corrisponde a quello indicato nella release, non aprirlo. Gli aggiornamenti interni usano una firma diversa, verificata dal gioco.</p></details>
           <details id="aggiornamenti"><summary>Come funzionano aggiornamenti e salvataggi?</summary><p>Il gioco ti avvisa quando è disponibile un aggiornamento. Le leghe restano sul PC: da <strong>Salvataggi</strong> puoi esportare una copia in formato <code>.tabellino</code>.</p></details>
