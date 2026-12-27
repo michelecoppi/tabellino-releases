@@ -54,4 +54,4 @@ Su PowerShell: `$env:TABELLINO_SITE_DIR = '.'; node scripts/sync-releases.mjs`.
 
 Controlla il diff e committa `index.html` e `releases-data.js` insieme. La pagina non richiede chiamate all’API di GitHub durante la navigazione, e il link «Controlla la release più recente su GitHub» rimane disponibile. Il manifest dell’updater del gioco non è gestito da questo script.
 
-Schermate, video e anteprima dei link in `assets/` si rigenerano con `capture.mjs` dal monorepo del gioco (`TABELLINO_SITE_DIR` indica questo clone).
+`team.js` (Genera la tua squadra) si ricompila con `distribution/releases-site/team/build.mjs` del monorepo del gioco. Schermate, video e anteprima dei link in `assets/` si rigenerano con `capture.mjs` dal monorepo del gioco (`TABELLINO_SITE_DIR` indica questo clone).

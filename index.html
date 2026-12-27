@@ -70,7 +70,7 @@
           </article>
           <article class="feature">
             <figure><a href="assets/schermata-playoff.webp" data-zoom="Tabellone playoff"><img loading="lazy" src="assets/schermata-playoff.webp" alt="Tabellone dei playoff della lega simulata" width="1440" height="900"></a></figure>
-            <div class="feature-copy"><p class="eyebrow">03 / Lega online</p><h3>Portaci gli amici.</h3><p>Uno ospita la lega, gli altri entrano con un codice. Ognuno guida la sua squadra: potete scambiarvi giocatori e sfidarvi in diretta.</p></div>
+            <div class="feature-copy"><p class="eyebrow">03 / Stagione</p><h3>Arriva in fondo.</h3><p>82 giornate, poi play-in e playoff al meglio delle sette. In estate draft, rinnovi e free agent: e si ricomincia, con chi è rimasto.</p></div>
           </article>
         </div>
       </div>
@@ -126,10 +126,59 @@
       </div>
     </section>
 
+    <section class="roles section-pad" id="squadra" aria-labelledby="team-title" hidden>
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">04 / La tua squadra</p><h2 id="team-title">Chi alleni stasera?</h2></div>
+          <p>Un tocco e nasce una squadra. Stemma, mascotte e divise sono disegnati come nel gioco, dove poi li cambi pezzo per pezzo.</p>
+        </div>
+        <div class="team" id="team-card">
+          <div class="team-crest" id="team-crest"></div>
+          <div class="team-info">
+            <p class="team-name" id="team-name" aria-live="polite"></p>
+            <div class="team-kits"><div id="team-home"></div><div id="team-away"></div></div>
+            <div class="actions">
+              <button class="button" id="team-new" type="button">Un’altra squadra</button>
+              <button class="button button-outline" id="team-share" type="button">Condividi</button>
+              <button class="button button-outline" id="team-image" type="button">Scarica immagine</button>
+            </div>
+            <p class="team-status" id="team-status" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="game section-pad" id="online" aria-labelledby="online-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">05 / Lega online</p><h2 id="online-title">In tre passi siete in lega.</h2></div>
+          <p>Uno ospita la lega sul suo PC, gli altri entrano con un codice. Ognuno guida la sua squadra: vi scambiate giocatori e vi sfidate in diretta.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <img loading="lazy" src="assets/online-codice.webp" width="741" height="276" alt="Invito della stanza con un codice di sei caratteri e il pulsante Copia il codice">
+            <h3><span aria-hidden="true">1.</span> Apri la stanza</h3>
+            <p>Crea la lega, scegli la squadra e manda il codice di sei caratteri. Ne serve uno per ogni amico.</p>
+          </li>
+          <li>
+            <img loading="lazy" src="assets/online-entra.webp" width="741" height="276" alt="Le sei caselle del codice compilate e il pulsante Unisciti">
+            <h3><span aria-hidden="true">2.</span> Entrano gli amici</h3>
+            <p>Scrivono il nome e il codice, poi prendono una squadra libera. Niente account.</p>
+          </li>
+          <li>
+            <img loading="lazy" src="assets/online-pronti.webp" width="741" height="276" alt="Due partecipanti collegati con le loro squadre: Giulia è pronta">
+            <h3><span aria-hidden="true">3.</span> Tutti pronti, si gioca</h3>
+            <p>Quando siete pronti il calendario avanza per tutti. Oppure giocate insieme la giornata in diretta.</p>
+          </li>
+        </ol>
+        <p class="steps-note">Chi ospita tiene aperto il gioco. Per stare nella stessa stanza serve la stessa versione.</p>
+      </div>
+    </section>
+
     <section class="releases section-pad" id="novita" aria-labelledby="release-title">
       <div class="wrap">
         <div class="section-head">
-          <div><p class="eyebrow">04 / Diario di sviluppo</p><h2 id="release-title">Cosa cambia in campo.</h2></div>
+          <div><p class="eyebrow">06 / Diario di sviluppo</p><h2 id="release-title">Cosa cambia in campo.</h2></div>
           <p>Le novità della versione attuale in chiaro; tutte le altre nel registro delle release.</p>
         </div>
         <div id="release-featured">
@@ -145,6 +194,16 @@
           </article>
           <!-- release-featured:end -->
         </div>
+        <figure class="compare" id="prima-e-dopo">
+          <figcaption><h3>L’arena, prima e dopo</h3><p>Dalla 0.6.0 del 3 dicembre alla 1.0.0. Sposta il cursore.</p></figcaption>
+          <div class="compare-stage">
+            <img loading="lazy" src="assets/arena-1-0-0.webp" width="1200" height="546" alt="Arena 3D della 1.0.0: giocatori con volti e gesti, pubblico pieno, panchine e parquet del club">
+            <img class="compare-old" loading="lazy" src="assets/arena-0-6-0.webp" width="1200" height="546" alt="Arena 3D della 0.6.0: figure semplici e tribune quasi vuote">
+            <span class="compare-tag compare-tag-old" aria-hidden="true">0.6.0</span><span class="compare-tag compare-tag-new" aria-hidden="true">1.0.0</span>
+            <span class="compare-line" aria-hidden="true"></span>
+            <input id="compare-range" type="range" min="0" max="100" value="50" aria-label="Quanto mostrare della 0.6.0" hidden>
+          </div>
+        </figure>
         <div class="archive">
           <div class="archive-head"><h3>Storico versioni</h3><a href="https://github.com/michelecoppi/tabellino-releases/releases">Tutte su GitHub</a></div>
           <div id="archive-controls" hidden>
@@ -159,7 +218,7 @@
 
     <section class="download section-pad" id="scarica" aria-labelledby="download-title">
       <div class="wrap download-grid">
-        <div><p class="eyebrow">05 / Download</p><h2 id="download-title">Ci vediamo sul parquet.</h2><p class="download-sub">Tabellino è disponibile per Windows 10 e 11 a 64 bit. Puoi iniziare in solitaria senza account.</p></div>
+        <div><p class="eyebrow">07 / Download</p><h2 id="download-title">Ci vediamo sul parquet.</h2><p class="download-sub">Tabellino è disponibile per Windows 10 e 11 a 64 bit. Puoi iniziare in solitaria senza account.</p></div>
         <div class="download-box">
           <!-- release-panel:start -->
           <p class="release-tag">Windows · x64</p>
@@ -175,7 +234,7 @@
 
     <section id="guida" class="support section-pad" aria-labelledby="support-title">
       <div class="wrap support-grid">
-        <div><p class="eyebrow">06 / Supporto</p><h2 id="support-title">Prima di entrare.</h2><p>Hai trovato un problema? <a href="https://github.com/michelecoppi/tabellino-releases/issues">Apri una segnalazione su GitHub</a> con versione del gioco, Windows e passi per riprodurlo.</p></div>
+        <div><p class="eyebrow">08 / Supporto</p><h2 id="support-title">Prima di entrare.</h2><p>Hai trovato un problema? <a href="https://github.com/michelecoppi/tabellino-releases/issues">Apri una segnalazione su GitHub</a> con versione del gioco, Windows e passi per riprodurlo.</p></div>
         <div class="questions">
           <details id="primo-avvio"><summary>Perché Windows mostra un avviso?</summary><p>L’installer iniziale non ha una firma di codice Windows. Scaricalo dalla pagina ufficiale di GitHub; se il file non corrisponde a quello indicato nella release, non aprirlo. Gli aggiornamenti interni usano una firma diversa, verificata dal gioco.</p></details>
           <details id="aggiornamenti"><summary>Come funzionano aggiornamenti e salvataggi?</summary><p>Il gioco ti avvisa quando è disponibile un aggiornamento. Le leghe restano sul PC: da <strong>Salvataggi</strong> puoi esportare una copia in formato <code>.tabellino</code>.</p></details>
@@ -187,7 +246,7 @@
   <dialog id="zoom" aria-labelledby="zoom-title"><div class="dialog-head"><p id="zoom-title"></p><form method="dialog"><button class="button button-sm" type="submit">Chiudi</button></form></div><img id="zoom-image" alt=""></dialog>
   <footer class="footer"><div class="wrap footer-grid">
     <a class="wordmark" href="#top"><img src="assets/favicon.svg" alt="" width="32" height="32">Tabellino</a>
-    <p>Squadre, giocatori e città inventati. Font Barlow e Barlow Condensed (SIL OFL). Dati per la calibrazione: <a href="https://github.com/statsbomb/open-data">StatsBomb</a> e <a href="https://github.com/swar/nba_api">nba_api</a>.</p>
+    <p>Squadre, giocatori e città inventati. Font Barlow e Barlow Condensed (SIL OFL). Alcuni simboli degli stemmi sono di <a href="https://game-icons.net">game-icons.net</a> (Lorc, Delapouite, Skoll e altri, <a href="https://creativecommons.org/licenses/by/3.0/deed.it">CC BY 3.0</a>), modificati. Dati per la calibrazione: <a href="https://github.com/statsbomb/open-data">StatsBomb</a> e <a href="https://github.com/swar/nba_api">nba_api</a>.</p>
     <a href="https://github.com/michelecoppi/tabellino-releases">GitHub</a>
   </div></footer>
 </body>

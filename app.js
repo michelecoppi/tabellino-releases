@@ -91,6 +91,111 @@
     }, { threshold: 0.25 }).observe(video);
   }
 
+  // Prima e dopo: senza JavaScript restano le due metà affiancate.
+  var range = document.getElementById('compare-range');
+  if (range) {
+    range.hidden = false;
+    range.addEventListener('input', function () { range.parentNode.style.setProperty('--cut', range.value + '%'); });
+  }
+
+  // Genera la tua squadra: `team.js` (codice del gioco) si scarica solo quando la sezione si avvicina.
+  var teamSection = document.getElementById('squadra');
+  if (teamSection) {
+    var team = null, loading = null;
+    var get = function (id) { return document.getElementById(id); };
+    var say = function (text) { get('team-status').textContent = text; };
+    var seedFromHash = function () { var m = /^#squadra-(\d{1,9})$/.exec(location.hash); return m ? Number(m[1]) : null; };
+    var teamLink = function () { return location.href.split('#')[0] + '#squadra-' + team.seed; };
+    var show = function (seed) {
+      team = window.tabellinoTeam.makeTeam(seed);
+      get('team-crest').innerHTML = team.crest;
+      get('team-home').innerHTML = team.home;
+      get('team-away').innerHTML = team.away;
+      get('team-name').replaceChildren(node('span', team.city), document.createTextNode(team.nickname));
+      get('team-card').style.setProperty('--team', team.field);
+      say('');
+    };
+    var load = function () {
+      loading = loading || new Promise(function (resolve, reject) {
+        var script = node('script');
+        script.src = 'team.js';
+        script.onload = resolve;
+        script.onerror = reject;
+        document.head.append(script);
+      }).then(function () {
+        var seed = seedFromHash();
+        show(seed === null ? Math.floor(Math.random() * 1e9) : seed);
+      }).catch(function () { teamSection.hidden = true; });
+      return loading;
+    };
+    var openTeam = function () {
+      var seed = seedFromHash();
+      if (seed === null) return;
+      load().then(function () { if (team.seed !== seed) show(seed); teamSection.scrollIntoView(); });
+    };
+    teamSection.hidden = false;
+    if ('IntersectionObserver' in window) {
+      var near = new IntersectionObserver(function (entries) {
+        if (entries.some(function (e) { return e.isIntersecting; })) { near.disconnect(); load(); }
+      }, { rootMargin: '900px' });
+      near.observe(teamSection);
+    } else load();
+    window.addEventListener('hashchange', openTeam);
+    openTeam();
+
+    get('team-new').addEventListener('click', function () {
+      if (!team) return;
+      show(Math.floor(Math.random() * 1e9));
+      history.replaceState(null, '', '#squadra-' + team.seed);
+    });
+    get('team-share').addEventListener('click', function () {
+      if (!team) return;
+      var link = teamLink();
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+        navigator.share({ title: team.city + ' ' + team.nickname, text: 'La mia squadra su Tabellino', url: link }).catch(function () {});
+      } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(link).then(function () { say('Link copiato: chi lo apre vede la tua squadra.'); }, function () { say(link); });
+      } else say(link);
+    });
+    get('team-image').addEventListener('click', function () {
+      if (!team) return;
+      var shown = team;
+      say('Preparo l’immagine…');
+      fetch('assets/fonts/barlow-condensed-latin-800-normal.woff2').then(function (r) { return r.blob(); }).then(function (blob) {
+        return new Promise(function (resolve) { var f = new FileReader(); f.onload = function () { resolve(f.result); }; f.readAsDataURL(blob); });
+      }).then(function (font) {
+        // Gli stemmi hanno misure proprie: qui le cambio e li poso nel riquadro.
+        var place = function (svg, x, y, w, h) {
+          return svg.replace(/^<svg([^>]*)>/, function (_, a) {
+            return '<svg xmlns="http://www.w3.org/2000/svg"' + a.replace(/ (width|height|x|y)="[^"]*"/g, '') + ' x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '">';
+          });
+        };
+        var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><style>@font-face{font-family:"Barlow Condensed";font-weight:800;src:url(' + font + ')}text{font-family:"Barlow Condensed",sans-serif;font-weight:800}</style>' +
+          '<rect width="1200" height="630" fill="#090f1d"/><rect width="1200" height="16" fill="' + shown.field + '"/><rect y="614" width="1200" height="16" fill="' + shown.accent + '"/>' +
+          place(shown.crest, 70, 100, 390, 429) +
+          '<text x="520" y="190" font-size="68" fill="#b8c5d9">' + shown.city.toUpperCase() + '</text><text x="516" y="310" font-size="132" fill="#f4efe5"' + (shown.nickname.length > 9 ? ' textLength="620" lengthAdjust="spacingAndGlyphs"' : '') + '>' + shown.nickname.toUpperCase() + '</text>' +
+          place(shown.home, 520, 350, 170, 200) + place(shown.away, 710, 350, 170, 200) +
+          '<text x="1130" y="560" font-size="40" fill="#ff657d" text-anchor="end">TABELLINO</text></svg>';
+        var image = new Image();
+        image.src = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
+        return image.decode().then(function () {
+          var canvas = node('canvas');
+          canvas.width = 1200; canvas.height = 630;
+          canvas.getContext('2d').drawImage(image, 0, 0);
+          URL.revokeObjectURL(image.src);
+          return new Promise(function (resolve) { canvas.toBlob(resolve, 'image/png'); });
+        });
+      }).then(function (png) {
+        var link = node('a');
+        link.href = URL.createObjectURL(png);
+        link.download = (shown.city + '-' + shown.nickname).toLowerCase() + '.png';
+        link.click();
+        setTimeout(function () { URL.revokeObjectURL(link.href); }, 10000);
+        say('Immagine scaricata.');
+      }).catch(function () { say('Non riesco a creare l’immagine in questo browser.'); });
+    });
+  }
+
   var dialog = document.getElementById('zoom');
   var caption = document.getElementById('zoom-title');
   var picture = document.getElementById('zoom-image');
