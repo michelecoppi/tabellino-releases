@@ -1,5 +1,65 @@
 window.tabellinoReleases = [
   {
+    "version": "1.0.0",
+    "tag": "v1.0.0",
+    "date": "27 dicembre 2026",
+    "url": "https://github.com/michelecoppi/tabellino-releases/releases/tag/v1.0.0",
+    "setup": {
+      "url": "https://github.com/michelecoppi/tabellino-releases/releases/download/v1.0.0/Tabellino_1.0.0_x64-setup.exe",
+      "size": "7,5 MB",
+      "checksum": "d3d0b0208e8ee4672395dce20d9eea453e6f5818e22c6ab42625c1f496de3972"
+    },
+    "groups": [
+      {
+        "title": "In breve",
+        "lines": [
+          "Due mestieri diversi e giocatori che si muovono davvero. Tabellino arriva alla prima versione completa."
+        ]
+      },
+      {
+        "title": "GM o allenatore: due carriere diverse",
+        "lines": [
+          "Ogni scelta ha un solo proprietario. Con le leve «Separate» il GM decide mercato, contratti e identità del club; l’allenatore decide minuti, quintetto, capitano e spogliatoio.",
+          "Il GM ti parla. Se alleni, ti spiega il progetto e le mosse e a volte chiede il tuo parere. Se dici «Tienilo», quel giocatore per un po’ non si cede.",
+          "Il GM sa dire di no. Pesa la tua richiesta, ti dice prima come la pensa e può farti una controproposta.",
+          "Chiedi all’allenatore. Se sei GM, dalla pagina Staff chiedi più minuti o riposo per un giocatore. Lui risponde subito e può rifiutare.",
+          "La tribuna. Da GM guardi la partita con contratti in scadenza, giovani da seguire e telefono.",
+          "Storie del tuo mestiere. Spogliatoio e minuti per chi allena, agenti e proprietà per chi dirige.",
+          "Partite importanti. Il piano partita arriva solo per le gare che contano, e puoi lasciarlo al vice.",
+          "Obiettivi sensati. Se il club ricostruisce, il presidente non ti chiede i playoff.",
+          "Meno interruzioni per il GM. Le proposte arrivano raccolte, non una alla volta.",
+          "Menu e Plancia mettono in alto le pagine del tuo mestiere. Con le leve «Tutte» comandi ancora tutto tu."
+        ]
+      },
+      {
+        "title": "Partita in 3D",
+        "lines": [
+          "Corsa vera. Falcata lunga, busto e bacino che ruotano, braccia e spalle sciolte.",
+          "Schiacciate. Otto stili, scelti da rincorsa, spazio e giocatore. Il ferro cede sotto chi si appende.",
+          "Palleggio, finte e tiri più naturali: peso sulla mano che palleggia, tre finte, polso che accompagna il tiro.",
+          "Tiri contestati, prese e rimbalzi con gesti propri.",
+          "Contropiedi veri. Corrono tutti fino al tiro: le ali larghe, i compagni a rimorchio, la difesa che rincorre.",
+          "Movimento senza palla. Chi è libero si sposta, chi passa si ricolloca e il difensore lo segue.",
+          "Niente statue. Chi è fermo sposta il peso, guarda la palla e reagisce.",
+          "Ombre morbide sotto i giocatori e pelle illuminata dall’arena.",
+          "I risultati non cambiano: cambia come li vedi. L’arena 3D si sceglie in Impostazioni → Partita."
+        ]
+      },
+      {
+        "title": "Online",
+        "lines": [
+          "Per entrare nella stessa stanza, host e ospiti devono aggiornare alla 1.0.0."
+        ]
+      },
+      {
+        "title": "Salvataggi",
+        "lines": [
+          "Le leghe della 0.9.0 si aprono e continuano. Le storie già iniziate finiscono come erano cominciate."
+        ]
+      }
+    ]
+  },
+  {
     "version": "0.9.0",
     "tag": "v0.9.0",
     "date": "26 dicembre 2026",
